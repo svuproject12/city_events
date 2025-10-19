@@ -1,0 +1,4 @@
+يمكن استخدام 
+user : admin
+password : admin
+للدخول الى لوحة التحكم
